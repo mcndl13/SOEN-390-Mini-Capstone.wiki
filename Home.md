@@ -8,23 +8,13 @@ This page outlines the acceptance tests conducted for user stories and features 
 ## Acceptance Test Cases
 
 ### US-1
-- **Test ID**: A3
-- **Feature/Functionality**: Switch between SGW and Loyola Campus.  
-- **User Story**: "As a user I want to Toggle between campuses so that I can Quickly switch between campuses"
+- **Test ID(s)**: A1, A2, A3
+- **Feature(s)**: 
+  - As a user I want to See both campus maps so I can Orient myself
+  - As a user I want to See campus building shapes so that I can Easily distinguish them
+  - As a user I want to Toggle between campuses so that I can Quickly switch between campuses
 
 ![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/US1.gif)
-
-- **Test Steps**:  
-  1. Open the mobile application.  
-  2. Navigate to the campus map.  
-  3. Verify that each building is displayed with its correct location.  
-  4. Switch to other campus.  
-
-- **Expected Results**:  
-  - Each Campus can be visited by tap on campus button.  
-
-- **Actual Results**:  
-  - (To be completed after testing.)  
 
 - **Status**: Pass/Fail  
 - **Comments**: None  
@@ -32,47 +22,82 @@ This page outlines the acceptance tests conducted for user stories and features 
 ---
 
 ### US-2
-- **Test ID**: A5  
-- **Feature/Functionality**: See additional building information.  
-- **User Story**: As a user I want to See additional building information (popup) so that I can Get extra relevant information  
+- **Test ID(s)**: A4
+- **Feature/Functionality**: As a user I want to See what building I am currently in so that I can Orient myself
 
-![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/US2.gif)
-
-- **Test Steps**:  
-  1. Open the mobile application.  
-  2. Navigate to the campus map.  
-  3. Tap On Marker 
-
-- **Expected Results**:  
-  - Each building has accurate information popup
-
-- **Actual Results**:  
-  - (To be completed after testing.)  
 
 - **Status**: Pass/Fail  
 - **Comments**: None  
 
 ---
 
-
 ### US-3
+- **Test ID**: A5  
+- **Feature/Functionality**: As a user I want to See additional building information (popup) so that I can Get extra relevant information  
+
+![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/US2.gif)
+
+
+- **Status**: Pass/Fail  
+
+---
+
+### US-4
+- **Test ID**: B1
+- **Feature/Functionality**: As a user I want to Be able to select a start and destination building (by clicking on building or typing its name) so that I can Get directions#15
+
+![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/USF.gif)
+
+- **Status**: Pass/Fail  
+- **Comments**: None  
+
+---
+
+### US-5
+- **Test ID**: B2, B4, B5
+- **Feature/Functionality**: 
+  - As a user I want to Be able to have the building I'm currently in as starting point so that I can Speed up my directions query
+  - As a user I want to Get directions from SGW to Loyola and vice-versa so that I can Get from one campus to 
+  - As a user I want to Choose between multiple transportation ways so that I can Choose what way of transportation 
+
+![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/USD.gif)
+
+- **Status**: Pass/Fail  
+- **Comments**: None  
+
+---
+
+### US-6
 - **Test ID**: B3
-- **Feature/Functionality**: Entering start and destination yields directions  
-- **User Story**: "As a user I want Directions to be shown on the map (Google API) so that I can Orient myself and follow directions"  
+- **Feature/Functionality**: As a user I want Directions to be shown on the map (Google API) so that I can Orient myself and follow directions
 
 ![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/US3.gif)
 
-- **Test Steps**:  
-  1. Open the mobile application.  
-  2. Navigate to the get directions.  
-  3. Enter starting point and end point
-  4. Trace Route  
+- **Status**: Pass/Fail  
+- **Comments**: None  
 
-- **Expected Results**:  
-  - A route is trace showing us how to get from starting point to destination
+---
 
-- **Actual Results**:  
-  - (To be completed after testing.)  
+### US-7
+- **Test ID**: D1
+- **Feature/Functionality**: As a user I want to Locate rooms (start/destination) in the Indoors map for a specific floor so that I can Orient myself
+
+![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/USI.gif)
+
+
+- **Status**: Pass/Fail  
+- **Comments**: None  
+
+---
+
+### US-8
+- **Test ID**: E1, E2, E3
+- **Feature/Functionality**: 
+   - As a user I want to See outdoor POI so that I can Orient myself and possibly go there
+   - As a user I want to See the nearest (or within a range) outdoor POI (i.e. coffee shop) so that I can Quickly choose to go there
+   - As a user I want to Directions to a selected outdoor POI so that I can Orient myself on the map
+
+![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/USP.gif)
 
 - **Status**: Pass/Fail  
 - **Comments**: None  
