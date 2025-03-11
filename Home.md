@@ -25,6 +25,7 @@ This page outlines the acceptance tests conducted for user stories and features 
 - **Test ID(s)**: A4
 - **Feature/Functionality**: As a user I want to See what building I am currently in so that I can Orient myself
 
+![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/USM.gif)
 
 - **Status**: Pass/Fail  
 - **Comments**: None  
