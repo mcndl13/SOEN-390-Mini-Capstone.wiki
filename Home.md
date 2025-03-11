@@ -36,7 +36,7 @@ This page outlines the acceptance tests conducted for user stories and features 
 - **Test ID**: A5  
 - **Feature/Functionality**: As a user I want to See additional building information (popup) so that I can Get extra relevant information  
 
-![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/US2.gif)
+![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/USZ.gif)
 
 
 - **Status**: Pass/Fail  
