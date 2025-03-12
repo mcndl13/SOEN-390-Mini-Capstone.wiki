@@ -23,6 +23,7 @@ https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/135
 ---
 
 ### US-2
+https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/136
 - **Test ID(s)**: A4
 - **Feature/Functionality**: As a user I want to See what building I am currently in so that I can Orient myself
 
@@ -34,6 +35,7 @@ https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/135
 ---
 
 ### US-3
+https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/137
 - **Test ID**: A5  
 - **Feature/Functionality**: As a user I want to See additional building information (popup) so that I can Get extra relevant information  
 
@@ -45,6 +47,7 @@ https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/135
 ---
 
 ### US-4
+https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/138
 - **Test ID**: B1
 - **Feature/Functionality**: As a user I want to Be able to select a start and destination building (by clicking on building or typing its name) so that I can Get directions#15
 
@@ -56,6 +59,7 @@ https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/135
 ---
 
 ### US-5
+https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/139
 - **Test ID**: B2, B4, B5
 - **Feature/Functionality**: 
   - As a user I want to Be able to have the building I'm currently in as starting point so that I can Speed up my directions query
@@ -70,6 +74,7 @@ https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/135
 ---
 
 ### US-6
+https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/140
 - **Test ID**: B3
 - **Feature/Functionality**: As a user I want Directions to be shown on the map (Google API) so that I can Orient myself and follow directions
 
@@ -81,6 +86,7 @@ https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/135
 ---
 
 ### US-7
+https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/141
 - **Test ID**: D1
 - **Feature/Functionality**: As a user I want to Locate rooms (start/destination) in the Indoors map for a specific floor so that I can Orient myself
 
@@ -93,6 +99,7 @@ https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/135
 ---
 
 ### US-8
+https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/142
 - **Test ID**: E1, E2, E3
 - **Feature/Functionality**: 
    - As a user I want to See outdoor POI so that I can Orient myself and possibly go there
