@@ -8,6 +8,7 @@ This page outlines the acceptance tests conducted for user stories and features 
 ## Acceptance Test Cases
 
 ### US-1
+https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/135
 - **Test ID(s)**: A1, A2, A3
 - **Feature(s)**: 
   - As a user I want to See both campus maps so I can Orient myself
