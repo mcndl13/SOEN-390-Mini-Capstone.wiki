@@ -60,11 +60,12 @@ https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/138
 
 ### US-5
 https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/139
-- **Test ID**: B2, B4, B5
+- **Test ID**: B2, B4, B5, B6
 - **Feature/Functionality**: 
   - As a user I want to Be able to have the building I'm currently in as starting point so that I can Speed up my directions query
   - As a user I want to Get directions from SGW to Loyola and vice-versa so that I can Get from one campus to 
-  - As a user I want to Choose between multiple transportation ways so that I can Choose what way of transportation 
+  - As a user I want to Choose between multiple transportation ways so that I can Choose what way of transportation
+  - As a user I want to Be able to see the Concordia Shuttle (with times and location) so that I can Consider taking it to get to the other campus
 
 ![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/USD.gif)
 
