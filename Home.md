@@ -113,3 +113,37 @@ https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/142
 - **Comments**: None  
 
 ---
+
+
+### US-9
+https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/141
+- **Test ID**: C1, C2, C3
+- **Feature/Functionality**:
+  - As a user I want to Connect to Google Calendar so that I can Have access to my schedule
+  - As a user I want to Find the schedules of my classes and their rooms so that I can Know when to go where
+  - As a user I want to Get directions to my next class (based on current time) so that I can Know where to go next
+
+![]()
+<img width="275" alt="Screenshot 2025-03-18 at 4 11 30 PM" src="https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/USCC.gif" />
+
+
+- **Status**: Pass/Fail  
+- **Comments**: None  
+
+---
+
+### US-10
+https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/141
+- **Test ID**: D2, D4, D6
+- **Feature/Functionality**: 
+  - As a user I want to See the shortest path between point A and point B indoors so that I can Get directions
+  - As a user I want to See highlighted indoor POI (washrooms, water fountains, etc.) so that I can Go there if I need to
+  - As a user I want to Get indoor directions from Building to Building so that I can Get precise directions on how to get from A to B
+
+![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/UCID.gif)
+
+
+- **Status**: Pass/Fail  
+- **Comments**: None  
+
+---
