@@ -121,10 +121,12 @@ This page outlines the acceptance tests conducted for user stories and features 
 ---
 
 ### [US-10](https://github.com/mcndl13/SOEN-390-Mini-Capstone/issues/151)
-- **Test ID**: D2, D4, D6
+- **Test ID**: D2, D3, D4, D5 D6
 - **Feature/Functionality**: 
   - As a user I want to See the shortest path between point A and point B indoors so that I can Get directions
+  - As a user I want to See directions for students with disabilities so that I can Have an accessible path for me
   - As a user I want to See highlighted indoor POI (washrooms, water fountains, etc.) so that I can Go there if I need to
+  - As a user I want to Be able to see directions between rooms in different floors so that I can Get detailed directions
   - As a user I want to Get indoor directions from Building to Building so that I can Get precise directions on how to get from A to B
 
 ![](https://github.com/mcndl13/SOEN-390-Mini-Capstone/blob/main/Use%20Case/UCID.gif)
